@@ -1,9 +1,9 @@
 cask "riptide" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.27.0"
-  sha256 arm:   "7265d779c3e57506d1b961eb83f2480bf766dc55ca71d90d956f1181974fb9ab",
-         intel: "dfe2e0973d0b929d2681cc1af3c75c03e51174d53a22a9ee151ee52f28548d74"
+  version "0.27.1"
+  sha256 arm:   "8f29016baed47e31de93980a7bded7610327643750fb2fb5bb8a612a8eea2652",
+         intel: "a0fbe9b2e23472a492a2c0ed7d406a2d0665faeb5eda016223e643f5c19b6b6b"
 
   url "https://github.com/joshzcold/riptide/releases/download/v#{version}/riptide-#{version}-macos-#{arch}.dmg"
   name "riptide"
